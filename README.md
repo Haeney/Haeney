@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Codex Status on ModelDial](https://img.shields.io/endpoint?url=https%3A%2F%2Fmodeldial.com%2Fapi%2Fstatus%2Fbadge%2Fcodex.json)](https://modeldial.com/status?product=codex)
+
 <!--
 **Haeney/Haeney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
